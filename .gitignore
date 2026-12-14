@@ -1,0 +1,8 @@
+# сборка
+*.so
+*.o
+# локальные файлы проб
+base.png
+*.png
+# test/exact/glass — ссылка на стекло вашей оболочки (см. README): ln -s ~/.config/quickshell/glass test/exact/glass
+test/exact/glass
